@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Elite Dental &amp; Aesthetic Studio — Lahore</title>
+<meta name="description" content="Advanced dental care and aesthetic smiles in Lahore. Laser whitening, invisible aligners, Hollywood smile makeovers, pain-free root canals, implants and gentle kids dentistry." />
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<!-- Fonts: Fraunces (luxury display serif) + Manrope (clean body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          teal: {
+            950: '#07231F',
+            900: '#0C332C',
+            800: '#123F37',
+            700: '#1B4D42',
+            600: '#256157',
+          },
+          gold: {
+            300: '#E7CE9A',
+            400: '#D7B876',
+            500: '#C9A467',
+            600: '#B08C4E',
+          },
+          ivory: '#FAF7F0',
+          stone: '#8C9490',
+        },
+        fontFamily: {
+          display: ['Fraunces', 'serif'],
+          body: ['Manrope', 'sans-serif'],
+        },
+      },
+    },
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Manrope', sans-serif; background-color: #FAF7F0; }
+  .font-display { font-family: 'Fraunces', serif; }
+
+  .smile-arc {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .badge-dot::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: #C9A467;
+    margin-right: 8px;
+  }
+
+  .grain {
+    background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-size: 3px 3px;
+  }
+
+  ::selection { background: #C9A467; color: #07231F; }
+
+  .card-hover { transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease; }
+  .card-hover:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -20px rgba(12,51,44,0.35); border-color: #C9A467; }
+
+  .whatsapp-ping {
+    animation: wa-ping 2.4s cubic-bezier(0,0,0.2,1) infinite;
+  }
+  @keyframes wa-ping {
+    0% { box-shadow: 0 0 0 0 rgba(16,185,129,0.55); }
+    70% { box-shadow: 0 0 0 16px rgba(16,185,129,0); }
+    100% { box-shadow: 0 0 0 0 rgba(16,185,129,0); }
+  }
+
+  .cta-pulse { animation: cta-pulse 2.6s ease-in-out infinite; }
+  @keyframes cta-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(5,150,105,0.45); }
+    50% { box-shadow: 0 0 0 10px rgba(5,150,105,0); }
+  }
+
+  .fade-up { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .fade-up.in { opacity: 1; transform: translateY(0); }
+
+  input[type="date"]::-webkit-calendar-picker-indicator,
+  input[type="time"]::-webkit-calendar-picker-indicator { filter: invert(20%); }
+
+  .map-frame { filter: sepia(8%) saturate(90%) hue-rotate(140deg) contrast(95%); }
+</style>
+</head>
+
+<body class="text-teal-900 antialiased">
+
+<!-- ============ NAVIGATION ============ -->
+<header id="top" class="sticky top-0 z-50 bg-ivory/90 backdrop-blur-md border-b border-teal-900/10">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex items-center justify-between h-20">
+      <!-- Logo -->
+      <a href="#top" class="flex items-center gap-3">
+        <span class="relative w-11 h-11 rounded-full bg-teal-900 flex items-center justify-center">
+          <i class="fa-solid fa-tooth text-gold-400 text-lg"></i>
+          <span class="absolute inset-0 rounded-full border border-gold-400/40"></span>
+        </span>
+        <span class="flex flex-col leading-none">
+          <span class="font-display text-xl tracking-tight text-teal-900">Elite Dental Studio</span>
+          <span class="text-[10px] tracking-[0.25em] uppercase text-gold-600 mt-1">Lahore · Aesthetic &amp; Restorative</span>
+        </span>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="hidden lg:flex items-center gap-9 text-sm font-semibold text-teal-800">
+        <a href="#services" class="hover:text-gold-600 transition-colors">Services</a>
+        <a href="#before-after" class="hover:text-gold-600 transition-colors">Before / After</a>
+        <a href="#reviews" class="hover:text-gold-600 transition-colors">Reviews</a>
+        <a href="#contact" class="hover:text-gold-600 transition-colors">Contact</a>
+      </nav>
+
+      <!-- CTA -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <a href="tel:+923074873106" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-teal-900/15 text-teal-900 text-sm font-semibold hover:border-teal-900/40 transition-colors">
+          <i class="fa-solid fa-phone-volume text-teal-700"></i> Call Clinic
+        </a>
+        <a href="#book" class="cta-pulse inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-emerald-600 text-white text-sm font-bold hover:bg-emerald-700 transition-colors">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span class="hidden sm:inline">Book Appointment</span>
+          <span class="sm:hidden">Book</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="relative overflow-hidden bg-teal-900">
+  <!-- background texture -->
+  <div class="absolute inset-0 grain opacity-40"></div>
+  <div class="absolute -top-40 -right-40 w-[32rem] h-[32rem] rounded-full bg-teal-700/40 blur-3xl"></div>
+  <div class="absolute -bottom-32 -left-20 w-[26rem] h-[26rem] rounded-full bg-gold-500/10 blur-3xl"></div>
+
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-14 pb-24 lg:pt-20 lg:pb-32 grid lg:grid-cols-2 gap-14 items-center">
+    <!-- Left copy -->
+    <div class="fade-up in">
+      <span class="badge-dot inline-flex items-center text-gold-300 text-xs tracking-[0.2em] uppercase font-semibold">
+        DHA Phase 5 &amp; Gulberg III, Lahore
+      </span>
+      <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] text-ivory mt-5">
+        Advanced Dental Care &amp;
+        <span class="italic text-gold-300">Aesthetic Smiles</span> in Lahore
+      </h1>
+      <p class="text-teal-100/80 text-base sm:text-lg mt-6 max-w-xl leading-relaxed">
+        Pain-free root canals, invisible aligners, teeth whitening, and Hollywood smile makeovers — delivered by certified dental specialists in a clinic built around comfort and precision.
+      </p>
+
+      <!-- Trust badges -->
+      <div class="flex flex-wrap gap-3 mt-8">
+        <span class="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-teal-50 text-xs font-semibold px-4 py-2 rounded-full">
+          <i class="fa-solid fa-users text-gold-300"></i> 5,000+ Happy Patients
+        </span>
+        <span class="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-teal-50 text-xs font-semibold px-4 py-2 rounded-full">
+          <i class="fa-solid fa-shield-halved text-gold-300"></i> Sterilized &amp; ISO Certified
+        </span>
+        <span class="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-teal-50 text-xs font-semibold px-4 py-2 rounded-full">
+          <i class="fa-solid fa-truck-medical text-gold-300"></i> Same-Day Emergency Care
+        </span>
+      </div>
+
+      <!-- Primary CTA -->
+      <div class="flex flex-col sm:flex-row gap-4 mt-10">
+        <a href="https://wa.me/923074873106?text=Assalam-o-Alaikum%2C%20I%20want%20to%20book%20a%20dental%20consultation%20at%20Elite%20Dental%20Studio."
+           target="_blank" rel="noopener"
+           class="whatsapp-ping inline-flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-4 rounded-full transition-colors">
+          <i class="fa-brands fa-whatsapp text-xl"></i> Book 1-Click WhatsApp Consultation
+        </a>
+        <a href="#services" class="inline-flex items-center justify-center gap-2 border border-white/20 text-ivory font-semibold px-7 py-4 rounded-full hover:bg-white/5 transition-colors">
+          View Services <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Right visual -->
+    <div class="fade-up in relative">
+      <div class="relative rounded-[2rem] bg-gradient-to-br from-teal-800 to-teal-900 border border-white/10 p-8 sm:p-10">
+        <div class="flex items-center justify-between mb-8">
+          <span class="font-display italic text-gold-300 text-lg">The Smile Arch</span>
+          <i class="fa-solid fa-star text-gold-400"></i>
+        </div>
+
+        <!-- smile arc signature svg -->
+        <svg viewBox="0 0 400 160" class="smile-arc mb-8">
+          <path d="M20 40 Q200 170 380 40" stroke="#D7B876" stroke-width="2" fill="none" opacity="0.5"/>
+          <path d="M20 20 Q200 150 380 20" stroke="#E7CE9A" stroke-width="2.5" fill="none"/>
+          <circle cx="20" cy="20" r="4" fill="#C9A467"/>
+          <circle cx="380" cy="20" r="4" fill="#C9A467"/>
+          <circle cx="200" cy="141" r="5" fill="#FAF7F0"/>
+        </svg>
+
+        <div class="grid grid-cols-3 gap-4 text-center">
+          <div class="bg-white/5 rounded-2xl py-4 border border-white/10">
+            <p class="font-display text-2xl text-ivory">12+</p>
+            <p class="text-[11px] text-teal-200/70 mt-1 uppercase tracking-wide">Years Practice</p>
+          </div>
+          <div class="bg-white/5 rounded-2xl py-4 border border-white/10">
+            <p class="font-display text-2xl text-ivory">4.9<span class="text-gold-300">★</span></p>
+            <p class="text-[11px] text-teal-200/70 mt-1 uppercase tracking-wide">Patient Rating</p>
+          </div>
+          <div class="bg-white/5 rounded-2xl py-4 border border-white/10">
+            <p class="font-display text-2xl text-ivory">30min</p>
+            <p class="text-[11px] text-teal-200/70 mt-1 uppercase tracking-wide">Avg. Wait Time</p>
+          </div>
+        </div>
+      </div>
+      <div class="absolute -bottom-6 -left-6 hidden sm:flex items-center gap-3 bg-ivory rounded-2xl px-5 py-4 shadow-xl border border-teal-900/5">
+        <i class="fa-solid fa-certificate text-gold-500 text-2xl"></i>
+        <div class="leading-tight">
+          <p class="text-sm font-bold text-teal-900">Certified Specialists</p>
+          <p class="text-xs text-stone">PMDC Registered Doctors</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- bottom arc divider -->
+  <svg viewBox="0 0 1440 60" class="block w-full text-ivory" preserveAspectRatio="none" style="height:48px;">
+    <path fill="currentColor" d="M0 60 Q720 -10 1440 60 L1440 60 L0 60 Z"></path>
+  </svg>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="bg-ivory py-20 sm:py-28">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-2xl mx-auto text-center mb-14 fade-up">
+      <span class="badge-dot inline-flex items-center justify-center text-gold-600 text-xs tracking-[0.2em] uppercase font-bold">Signature Treatments</span>
+      <h2 class="font-display text-3xl sm:text-4xl text-teal-900 mt-4">Care built around your smile's ambition</h2>
+      <p class="text-stone mt-4">From everyday brightening to full aesthetic transformations — every treatment plan is designed with your specialist, one-to-one.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Card 1 -->
+      <div class="card-hover group bg-white rounded-2xl p-7 border border-teal-900/8">
+        <div class="w-14 h-14 rounded-xl bg-teal-900 flex items-center justify-center mb-6">
+          <i class="fa-solid fa-sun text-gold-400 text-xl"></i>
+        </div>
+        <span class="text-[11px] font-bold uppercase tracking-wide text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Most Requested</span>
+        <h3 class="font-display text-xl text-teal-900 mt-4">Laser Teeth Whitening &amp; Polishing</h3>
+        <p class="text-sm text-stone mt-2 leading-relaxed">Clinical-grade laser whitening that lifts years of staining in a single visit, finished with a mirror-smooth polish.</p>
+        <a href="#book" class="inline-flex items-center gap-2 text-sm font-bold text-teal-800 mt-5 hover:text-gold-600 transition-colors">Consult for this <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card-hover group bg-white rounded-2xl p-7 border border-teal-900/8">
+        <div class="w-14 h-14 rounded-xl bg-teal-900 flex items-center justify-center mb-6">
+          <i class="fa-solid fa-teeth text-gold-400 text-xl"></i>
+        </div>
+        <span class="text-[11px] font-bold uppercase tracking-wide text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Invisible Comfort</span>
+        <h3 class="font-display text-xl text-teal-900 mt-4">Clear Invisible Aligners &amp; Braces</h3>
+        <p class="text-sm text-stone mt-2 leading-relaxed">Discreetly straighten teeth with custom-fit clear aligners — no metal, no diet restrictions, real results.</p>
+        <a href="#book" class="inline-flex items-center gap-2 text-sm font-bold text-teal-800 mt-5 hover:text-gold-600 transition-colors">Consult for this <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card-hover group bg-white rounded-2xl p-7 border border-teal-900/8">
+        <div class="w-14 h-14 rounded-xl bg-teal-900 flex items-center justify-center mb-6">
+          <i class="fa-solid fa-gem text-gold-400 text-xl"></i>
+        </div>
+        <span class="text-[11px] font-bold uppercase tracking-wide text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Signature</span>
+        <h3 class="font-display text-xl text-teal-900 mt-4">Hollywood Smile &amp; Porcelain Veneers</h3>
+        <p class="text-sm text-stone mt-2 leading-relaxed">A full aesthetic makeover using ultra-thin porcelain veneers designed around your face and skin tone.</p>
+        <a href="#book" class="inline-flex items-center gap-2 text-sm font-bold text-teal-800 mt-5 hover:text-gold-600 transition-colors">Consult for this <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card-hover group bg-white rounded-2xl p-7 border border-teal-900/8">
+        <div class="w-14 h-14 rounded-xl bg-teal-900 flex items-center justify-center mb-6">
+          <i class="fa-solid fa-syringe text-gold-400 text-xl"></i>
+        </div>
+        <span class="text-[11px] font-bold uppercase tracking-wide text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Pain-Free Protocol</span>
+        <h3 class="font-display text-xl text-teal-900 mt-4">Pain-Free Root Canal Treatment</h3>
+        <p class="text-sm text-stone mt-2 leading-relaxed">Rotary endodontics and gentle anesthesia protocols make root canal therapy calm, quick, and comfortable.</p>
+        <a href="#book" class="inline-flex items-center gap-2 text-sm font-bold text-teal-800 mt-5 hover:text-gold-600 transition-colors">Consult for this <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card-hover group bg-white rounded-2xl p-7 border border-teal-900/8">
+        <div class="w-14 h-14 rounded-xl bg-teal-900 flex items-center justify-center mb-6">
+          <i class="fa-solid fa-screwdriver-wrench text-gold-400 text-xl"></i>
+        </div>
+        <span class="text-[11px] font-bold uppercase tracking-wide text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Permanent Fix</span>
+        <h3 class="font-display text-xl text-teal-900 mt-4">Dental Implants &amp; Restoration</h3>
+        <p class="text-sm text-stone mt-2 leading-relaxed">Titanium implants and full-arch restoration that look, feel, and function like natural teeth again.</p>
+        <a href="#book" class="inline-flex items-center gap-2 text-sm font-bold text-teal-800 mt-5 hover:text-gold-600 transition-colors">Consult for this <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="card-hover group bg-white rounded-2xl p-7 border border-teal-900/8">
+        <div class="w-14 h-14 rounded-xl bg-teal-900 flex items-center justify-center mb-6">
+          <i class="fa-solid fa-child-reaching text-gold-400 text-xl"></i>
+        </div>
+        <span class="text-[11px] font-bold uppercase tracking-wide text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Family Friendly</span>
+        <h3 class="font-display text-xl text-teal-900 mt-4">Pediatric / Kids Gentle Dentistry</h3>
+        <p class="text-sm text-stone mt-2 leading-relaxed">A calm, playful environment and gentle techniques that keep your child's first dental visits fear-free.</p>
+        <a href="#book" class="inline-flex items-center gap-2 text-sm font-bold text-teal-800 mt-5 hover:text-gold-600 transition-colors">Consult for this <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEFORE / AFTER ============ -->
+<section id="before-after" class="bg-teal-900 py-20 sm:py-24 relative overflow-hidden">
+  <div class="absolute inset-0 grain opacity-30"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-2xl mx-auto text-center mb-14">
+      <span class="badge-dot inline-flex items-center justify-center text-gold-300 text-xs tracking-[0.2em] uppercase font-bold">Real Transformations</span>
+      <h2 class="font-display text-3xl sm:text-4xl text-ivory mt-4">Before &amp; After</h2>
+      <p class="text-teal-100/70 mt-4">A glimpse of the results our patients walk out with — every case planned and approved by a specialist first.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+        <div class="grid grid-cols-2">
+          <div class="aspect-square bg-teal-800 flex items-center justify-center text-teal-400/50 text-xs uppercase tracking-widest">Before</div>
+          <div class="aspect-square bg-teal-700 flex items-center justify-center text-gold-300/70 text-xs uppercase tracking-widest">After</div>
+        </div>
+        <p class="text-ivory font-semibold text-sm p-4">Hollywood Smile Makeover</p>
+      </div>
+      <div class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+        <div class="grid grid-cols-2">
+          <div class="aspect-square bg-teal-800 flex items-center justify-center text-teal-400/50 text-xs uppercase tracking-widest">Before</div>
+          <div class="aspect-square bg-teal-700 flex items-center justify-center text-gold-300/70 text-xs uppercase tracking-widest">After</div>
+        </div>
+        <p class="text-ivory font-semibold text-sm p-4">Porcelain Veneers, 6 Units</p>
+      </div>
+      <div class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+        <div class="grid grid-cols-2">
+          <div class="aspect-square bg-teal-800 flex items-center justify-center text-teal-400/50 text-xs uppercase tracking-widest">Before</div>
+          <div class="aspect-square bg-teal-700 flex items-center justify-center text-gold-300/70 text-xs uppercase tracking-widest">After</div>
+        </div>
+        <p class="text-ivory font-semibold text-sm p-4">Clear Aligner Journey, 9 Months</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section id="reviews" class="bg-ivory py-20 sm:py-28">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-2xl mx-auto text-center mb-14">
+      <span class="badge-dot inline-flex items-center justify-center text-gold-600 text-xs tracking-[0.2em] uppercase font-bold">Patient Voices</span>
+      <h2 class="font-display text-3xl sm:text-4xl text-teal-900 mt-4">Trusted across Lahore</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-7 border border-teal-900/8">
+        <div class="flex gap-1 text-gold-500 text-sm mb-4">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-sm text-teal-800 leading-relaxed">"My root canal was completely painless — I genuinely didn't expect that. The team explained every step before doing it."</p>
+        <p class="text-xs font-bold text-teal-900 mt-5">Ayesha K. — DHA Phase 5</p>
+      </div>
+      <div class="bg-white rounded-2xl p-7 border border-teal-900/8">
+        <div class="flex gap-1 text-gold-500 text-sm mb-4">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-sm text-teal-800 leading-relaxed">"Got my Hollywood smile done here. The consultation alone felt more thorough than three other clinics combined."</p>
+        <p class="text-xs font-bold text-teal-900 mt-5">Hamza R. — Gulberg III</p>
+      </div>
+      <div class="bg-white rounded-2xl p-7 border border-teal-900/8">
+        <div class="flex gap-1 text-gold-500 text-sm mb-4">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-sm text-teal-800 leading-relaxed">"My son actually asked to go back for his next check-up. That says everything about how gentle the pediatric team is."</p>
+        <p class="text-xs font-bold text-teal-900 mt-5">Sana M. — Model Town</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING FORM ============ -->
+<section id="book" class="bg-teal-900 py-20 sm:py-28 relative overflow-hidden">
+  <div class="absolute inset-0 grain opacity-30"></div>
+  <div class="relative max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="max-w-2xl mx-auto text-center mb-12">
+      <span class="badge-dot inline-flex items-center justify-center text-gold-300 text-xs tracking-[0.2em] uppercase font-bold">Reserve Your Visit</span>
+      <h2 class="font-display text-3xl sm:text-4xl text-ivory mt-4">Book your appointment</h2>
+      <p class="text-teal-100/70 mt-4">Fill in your details — we'll open WhatsApp with everything pre-filled so you can confirm in one tap.</p>
+    </div>
+
+    <form id="bookingForm" class="bg-ivory rounded-3xl p-6 sm:p-10 grid sm:grid-cols-2 gap-5">
+      <div class="sm:col-span-1">
+        <label class="block text-xs font-bold uppercase tracking-wide text-teal-800 mb-2">Patient Name</label>
+        <input type="text" id="patientName" required placeholder="e.g. Ahmed Ali"
+          class="w-full px-4 py-3 rounded-xl border border-teal-900/15 bg-white text-teal-900 placeholder-stone/60 focus:outline-none focus:ring-2 focus:ring-gold-500" />
+      </div>
+
+      <div class="sm:col-span-1">
+        <label class="block text-xs font-bold uppercase tracking-wide text-teal-800 mb-2">Phone / WhatsApp Number</label>
+        <input type="tel" id="patientPhone" required placeholder="03XX-XXXXXXX"
+          class="w-full px-4 py-3 rounded-xl border border-teal-900/15 bg-white text-teal-900 placeholder-stone/60 focus:outline-none focus:ring-2 focus:ring-gold-500" />
+      </div>
+
+      <div class="sm:col-span-1">
+        <label class="block text-xs font-bold uppercase tracking-wide text-teal-800 mb-2">Select Treatment / Concern</label>
+        <select id="treatment" required
+          class="w-full px-4 py-3 rounded-xl border border-teal-900/15 bg-white text-teal-900 focus:outline-none focus:ring-2 focus:ring-gold-500">
+          <option value="" disabled selected>Choose a treatment</option>
+          <option>Laser Teeth Whitening &amp; Polishing</option>
+          <option>Clear Invisible Aligners &amp; Braces</option>
+          <option>Hollywood Smile / Porcelain Veneers</option>
+          <option>Pain-Free Root Canal Treatment</option>
+          <option>Dental Implants &amp; Restoration</option>
+          <option>Pediatric / Kids Dentistry</option>
+          <option>General Check-up / Not Sure Yet</option>
+        </select>
+      </div>
+
+      <div class="sm:col-span-1">
+        <label class="block text-xs font-bold uppercase tracking-wide text-teal-800 mb-2">Select Doctor / Specialist (optional)</label>
+        <select id="doctor"
+          class="w-full px-4 py-3 rounded-xl border border-teal-900/15 bg-white text-teal-900 focus:outline-none focus:ring-2 focus:ring-gold-500">
+          <option value="No Preference" selected>No preference</option>
+          <option>Dr. Sana Malik — Cosmetic &amp; Restorative</option>
+          <option>Dr. Bilal Ahmed — Endodontics (Root Canal)</option>
+          <option>Dr. Fatima Chaudhry — Orthodontics (Aligners)</option>
+          <option>Dr. Omar Sheikh — Pediatric Dentistry</option>
+        </select>
+      </div>
+
+      <div class="sm:col-span-1">
+        <label class="block text-xs font-bold uppercase tracking-wide text-teal-800 mb-2">Preferred Date</label>
+        <input type="date" id="preferredDate" required
+          class="w-full px-4 py-3 rounded-xl border border-teal-900/15 bg-white text-teal-900 focus:outline-none focus:ring-2 focus:ring-gold-500" />
+      </div>
+
+      <div class="sm:col-span-1">
+        <label class="block text-xs font-bold uppercase tracking-wide text-teal-800 mb-2">Preferred Time Slot</label>
+        <input type="time" id="preferredTime" required
+          class="w-full px-4 py-3 rounded-xl border border-teal-900/15 bg-white text-teal-900 focus:outline-none focus:ring-2 focus:ring-gold-500" />
+      </div>
+
+      <div class="sm:col-span-2 mt-2">
+        <button type="submit"
+          class="w-full inline-flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-4 rounded-full transition-colors">
+          <i class="fa-brands fa-whatsapp text-xl"></i> Confirm Appointment via WhatsApp
+        </button>
+        <p class="text-center text-xs text-stone mt-3">You'll be redirected to WhatsApp with your details already filled in — just hit send.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ LOCATION / MAP ============ -->
+<section id="contact" class="bg-ivory py-20 sm:py-28">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-10 items-stretch">
+    <div class="flex flex-col justify-center">
+      <span class="badge-dot inline-flex items-center text-gold-600 text-xs tracking-[0.2em] uppercase font-bold">Visit Us</span>
+      <h2 class="font-display text-3xl sm:text-4xl text-teal-900 mt-4">Find the studio</h2>
+      <p class="text-stone mt-4 max-w-md leading-relaxed">Conveniently located with dedicated parking, a quiet waiting lounge, and same-day emergency slots reserved every day.</p>
+
+      <div class="mt-8 space-y-5">
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-teal-900 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-location-dot text-gold-400"></i>
+          </div>
+          <div>
+            <p class="font-bold text-teal-900 text-sm">Clinic Address</p>
+            <p class="text-sm text-stone mt-1">Elite Dental &amp; Aesthetic Studio, Plot 12-C, Commercial Boulevard,<br/>DHA Phase 5 / Gulberg III, Lahore, Pakistan</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-teal-900 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-clock text-gold-400"></i>
+          </div>
+          <div>
+            <p class="font-bold text-teal-900 text-sm">Operating Hours</p>
+            <p class="text-sm text-stone mt-1">Mon – Sat: 11:00 AM – 9:00 PM<br/>Sunday: Closed</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-teal-900 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-phone text-gold-400"></i>
+          </div>
+          <div>
+            <p class="font-bold text-teal-900 text-sm">Phone</p>
+            <p class="text-sm text-stone mt-1">+92 307 4873106</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="tel:+923074873106" class="inline-flex items-center justify-center gap-2 mt-8 border border-teal-900/20 text-teal-900 font-semibold px-6 py-3.5 rounded-full hover:bg-teal-900 hover:text-ivory transition-colors w-fit">
+        <i class="fa-solid fa-phone-volume"></i> Call Clinic Now
+      </a>
+    </div>
+
+    <div class="rounded-3xl overflow-hidden border border-teal-900/10 min-h-[360px]">
+      <iframe
+        class="map-frame w-full h-full min-h-[360px]"
+        src="https://www.google.com/maps?q=DHA+Phase+5+Lahore&output=embed"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Elite Dental Studio Location">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-teal-950 text-teal-200/70 py-14">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid sm:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-9 h-9 rounded-full bg-teal-900 border border-gold-400/30 flex items-center justify-center">
+            <i class="fa-solid fa-tooth text-gold-400 text-sm"></i>
+          </span>
+          <span class="font-display text-lg text-ivory">Elite Dental Studio</span>
+        </div>
+        <p class="text-sm leading-relaxed max-w-xs">Advanced, aesthetic-first dental care in the heart of Lahore — precision, comfort, and honest treatment plans.</p>
+      </div>
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wide text-gold-400 mb-4">Quick Links</p>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#services" class="hover:text-ivory transition-colors">Services</a></li>
+          <li><a href="#before-after" class="hover:text-ivory transition-colors">Before / After</a></li>
+          <li><a href="#reviews" class="hover:text-ivory transition-colors">Reviews</a></li>
+          <li><a href="#book" class="hover:text-ivory transition-colors">Book Appointment</a></li>
+          <li><a href="#contact" class="hover:text-ivory transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wide text-gold-400 mb-4">Get in Touch</p>
+        <ul class="space-y-2 text-sm">
+          <li><i class="fa-solid fa-phone mr-2 text-gold-400/80"></i>+92 307 4873106</li>
+          <li><i class="fa-solid fa-location-dot mr-2 text-gold-400/80"></i>DHA Phase 5, Lahore</li>
+          <li><i class="fa-solid fa-clock mr-2 text-gold-400/80"></i>Mon–Sat, 11AM–9PM</li>
+        </ul>
+      </div>
+    </div>
+    <p class="text-xs text-center pt-8">© 2026 Elite Dental &amp; Aesthetic Studio, Lahore. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============ FLOATING WHATSAPP ASSISTANT ============ -->
+<a href="https://wa.me/923074873106?text=Assalam-o-Alaikum%2C%20I%20have%20a%20question%20for%20the%20clinic%20receptionist."
+   target="_blank" rel="noopener"
+   class="fixed bottom-6 right-6 z-50 flex items-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white pl-4 pr-5 py-3.5 rounded-full shadow-2xl transition-colors">
+  <span class="relative flex items-center justify-center w-8 h-8">
+    <span class="whatsapp-ping absolute inset-0 rounded-full bg-emerald-500"></span>
+    <i class="fa-brands fa-whatsapp relative text-xl"></i>
+  </span>
+  <span class="hidden sm:block text-sm font-bold leading-tight">Chat with Clinic<br/>Receptionist</span>
+</a>
+
+<script>
+  // Fade-up on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Booking form -> WhatsApp
+  const form = document.getElementById('bookingForm');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById('patientName').value.trim();
+    const phone = document.getElementById('patientPhone').value.trim();
+    const treatment = document.getElementById('treatment').value;
+    const doctor = document.getElementById('doctor').value;
+    const date = document.getElementById('preferredDate').value;
+    const time = document.getElementById('preferredTime').value;
+
+    if (!name || !phone || !treatment || !date || !time) {
+      alert('Please fill in all required fields before confirming.');
+      return;
+    }
+
+    // Format date nicely (e.g. 25 Aug 2026)
+    const dateObj = new Date(date + 'T00:00:00');
+    const formattedDate = dateObj.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+
+    // Format time to 12-hour
+    const [hh, mm] = time.split(':');
+    const timeObj = new Date();
+    timeObj.setHours(parseInt(hh, 10), parseInt(mm, 10));
+    const formattedTime = timeObj.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', hour12: true });
+
+    const slot = formattedDate + ' at ' + formattedTime;
+
+    const message =
+      'Assalam-o-Alaikum, I want to book a dental consultation at Elite Dental Studio.%0A' +
+      'Patient Name: ' + encodeURIComponent(name) + '%0A' +
+      'Phone: ' + encodeURIComponent(phone) + '%0A' +
+      'Treatment: ' + encodeURIComponent(treatment) + '%0A' +
+      'Preferred Slot: ' + encodeURIComponent(slot) + '%0A' +
+      'Preferred Doctor: ' + encodeURIComponent(doctor);
+
+    const whatsappUrl = 'https://wa.me/923074873106?text=' + message;
+    window.open(whatsappUrl, '_blank');
+  });
+</script>
+
+</body>
+</html>
